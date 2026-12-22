@@ -81,18 +81,18 @@ Sungjune Park, Hyunjun Kim, **Beomchan Park**, Yong Man Ro
 
 ## 2024
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><img src='images/publications/meteor.png' alt="Meteor" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2024</div><img src='images/publications/phantom.png' alt="Phantom" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Meteor: Mamba-based Traversal of Rationale for Large Language and Vision Models](https://arxiv.org/abs/2405.15574)
+[Phantom of Latent for Large Language and Vision Models](https://arxiv.org/abs/2409.14713)
 
-Byung-Kwan Lee, Chae Won Kim, **Beomchan Park**, Yong Man Ro
+Byung-Kwan Lee, Sangyun Chung, Chae Won Kim, **Beomchan Park**, Yong Man Ro
 
-*2024 Conference on Neural Information Processing Systems (NeurIPS).*
+*arXiv preprint, 2024.*
 
-[**Paper**](https://arxiv.org/abs/2405.15574) · [**Code**](https://github.com/ByungKwanLee/Meteor)
+[**Paper**](https://arxiv.org/abs/2409.14713) · [**Code**](https://github.com/ByungKwanLee/Phantom)
 
-- Incorporating multifaceted rationales through Mamba to improve the reasoning capabilities of vision-language models efficiently.
+- Enhancing vision-language learning through temporary expansion of latent hidden dimensions for efficient multimodal models.
 
 </div>
 </div>
@@ -109,6 +109,22 @@ Byung-Kwan Lee, Sangyun Chung, Chae Won Kim, **Beomchan Park**, Yong Man Ro
 [**Paper**](https://aclanthology.org/2024.emnlp-main.633/) · [**Code**](https://github.com/ByungKwanLee/TroL)
 
 - Improving vision-language modeling capabilities through token-wise layer reuse without substantially increasing model size.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><img src='images/publications/meteor.png' alt="Meteor" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Meteor: Mamba-based Traversal of Rationale for Large Language and Vision Models](https://arxiv.org/abs/2405.15574)
+
+Byung-Kwan Lee, Chae Won Kim, **Beomchan Park**, Yong Man Ro
+
+*2024 Conference on Neural Information Processing Systems (NeurIPS).*
+
+[**Paper**](https://arxiv.org/abs/2405.15574) · [**Code**](https://github.com/ByungKwanLee/Meteor)
+
+- Incorporating multifaceted rationales through Mamba to improve the reasoning capabilities of vision-language models efficiently.
 
 </div>
 </div>
@@ -141,22 +157,6 @@ Byung-Kwan Lee, **Beomchan Park**, Chae Won Kim, Yong Man Ro
 [**Paper**](https://aclanthology.org/2024.findings-acl.66/) · [**Code**](https://github.com/ByungKwanLee/CoLLaVO)
 
 - Improving object-level visual understanding and zero-shot vision-language performance through Crayon Prompts and Dual QLoRA.
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2024</div><img src='images/publications/phantom.png' alt="Phantom" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Phantom of Latent for Large Language and Vision Models](https://arxiv.org/abs/2409.14713)
-
-Byung-Kwan Lee, Sangyun Chung, Chae Won Kim, **Beomchan Park**, Yong Man Ro
-
-*arXiv preprint, 2024.*
-
-[**Paper**](https://arxiv.org/abs/2409.14713) · [**Code**](https://github.com/ByungKwanLee/Phantom)
-
-- Enhancing vision-language learning through temporary expansion of latent hidden dimensions for efficient multimodal models.
 
 </div>
 </div>
