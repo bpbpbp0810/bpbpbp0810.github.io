@@ -4,12 +4,12 @@ main:
 
   - title: "Education"
     url: "/#-education"
+    
+  - title: "Honors and Awards"
+    url: "/#-honors-and-awards"
 
   - title: "Publications"
     url: "/#-publications"
-
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
 
   - title: "Academic Service"
     url: "/#-academic-service"
