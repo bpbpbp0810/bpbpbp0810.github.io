@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Beomchan Park"
-description              : "Personal academic and research website"
+description              : 
 repository               : "bpbpbp0810/bpbpbp0810.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Beomchan Park"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "IVL Lab., School of Electrical Engineering, KAIST"
+  bio              : "IVL Lab.<br>School of Electrical Engineering<br>KAIST"
   location         : "Daejeon, Republic of Korea"
   employer         :
   pubmed           : 
