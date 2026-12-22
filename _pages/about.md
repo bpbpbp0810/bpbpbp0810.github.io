@@ -41,7 +41,8 @@ I'm broadly interested in computer vision and multimodal AI, with a particular f
   Paper: [Meteor: Mamba-based Traversal of Rationale for Large Language and Vision Models](https://arxiv.org/abs/2405.15574)
 
 - *2024*, **Best Paper Award**, KCC Explainable AI (XAI) Workshop.  
-  Paper: [CoLLaVO: Crayon Large Language and Vision mOdel](https://aclanthology.org/2024.findings-acl.66/)
+  Paper: [CoLLaVO: Crayon Large Language and Vision mOdel](https://aclanthology.org/2024.findings-acl.66/)  
+  [KAIST News](https://news.kaist.ac.kr/news/html/news/?mode=V&mng_no=38170) · [INEEJI News](https://www.ineeji.com/en/html/press/press_view.php?idx=249)
 
 - *2023 – Present*, **Government Scholarship**, KAIST.
 
