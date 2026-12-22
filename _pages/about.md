@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I'm Beomchan Park, a Ph.D. student at [KAIST](https://www.kaist.ac.kr/en/), advised by [Prof. Yong Man Ro](https://www.ivllab.kaist.ac.kr/people/professor) at the [Integrated Vision and Language (IVL) Lab](https://www.ivllab.kaist.ac.kr/). I received my B.S. in Electrical Engineering from Korea University.
+Hi! I'm Beomchan Park, a Ph.D. candidate at [KAIST](https://www.kaist.ac.kr/en/), advised by [Prof. Yong Man Ro](https://www.ivllab.kaist.ac.kr/people/professor) at the [Integrated Vision and Language (IVL) Lab](https://www.ivllab.kaist.ac.kr/). I received my B.S. in Electrical Engineering from Korea University.
 
 I'm broadly interested in computer vision and multimodal AI, with a particular focus on **3D/4D visual understanding** and **robust training** in MLLMs/LVLMs. My research aims to develop AI models that can understand the 3D world and perform reliably in real-world environments.
 
@@ -27,7 +27,7 @@ I'm broadly interested in computer vision and multimodal AI, with a particular f
 # 📖 Education
 
 - *2023 – Present*, **KAIST**, Daejeon, Republic of Korea  
-  Ph.D. Student in Electrical Engineering (M.S.–Ph.D. Integrated Program)  
+  Ph.D. Candidate in Electrical Engineering (M.S.–Ph.D. Integrated Program)  
   Advisor: Prof. Yong Man Ro
 
 - *2017 – 2023*, **Korea University**, Seoul, Republic of Korea  
@@ -191,8 +191,9 @@ Byung-Kwan Lee, **Beomchan Park**, Chae Won Kim, Yong Man Ro
 
 **Conference and Workshop Reviewer**
 
+- International Conference on Learning Representations (ICLR), 2027
+- ACL Rolling Review (ARR), May 2025, October 2026
 - IEEE International Conference on Image Processing (ICIP) Workshops, 2024, 2025
-- ACL Rolling Review (ARR), May 2025
 
 **Journal Reviewer**
 
@@ -205,6 +206,7 @@ Byung-Kwan Lee, **Beomchan Park**, Chae Won Kim, Yong Man Ro
 
 **Teaching Assistant, KAIST**
 
+- EE.93200 Ph.D. Seminar (EE Colloquium) (Fall 2026)
 - EE.30005 Introduction to Electronics Design Lab (Fall 2023, Spring 2024, Spring 2026)
 - EE.20002 Signals and Systems (Fall 2025)
 - EE.40074 Introduction to Multimedia (Spring 2025)
