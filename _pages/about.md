@@ -23,6 +23,17 @@ I'm broadly interested in computer vision and multimodal AI, with a particular f
 
 <!-- <a href="https://scholar.google.com/citations?user=8r2twQYAAAAJ&hl=en"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar Citations"></a> -->
 
+
+# 📖 Education
+
+- *2023 – Present*, **KAIST**, Daejeon, Republic of Korea  
+  Ph.D. Student in Electrical Engineering (M.S.–Ph.D. Integrated Program)  
+  Advisor: Prof. Yong Man Ro
+
+- *2017 – 2023*, **Korea University**, Seoul, Republic of Korea  
+  B.S. in Electrical Engineering
+
+
 # 📝 Publications
 
 <small>* Equal contribution.</small>
@@ -161,18 +172,40 @@ Byung-Kwan Lee, **Beomchan Park**, Chae Won Kim, Yong Man Ro
 </div>
 </div>
 
+
 # 🎖 Honors and Awards
+
 - *2025*, **Bronze Prize**, 31st Samsung HumanTech Paper Awards (Computer Science & Engineering).  
   Paper: [Meteor: Mamba-based Traversal of Rationale for Large Language and Vision Models](https://arxiv.org/abs/2405.15574)
+
 - *2024*, **Best Paper Award**, KCC Explainable AI (XAI) Workshop.  
   Paper: [CoLLaVO: Crayon Large Language and Vision mOdel](https://aclanthology.org/2024.findings-acl.66/)
+
 - *2023 – Present*, **Government Scholarship**, KAIST.
+
 - *2021*, **Honorable Mention**, The World Embedded Software Contest (Intelligent Humanoid Division).  
   [Demo Video](https://www.youtube.com/watch?v=iA-TCOKYVdk)
 
-# 📖 Education
-- *2023 – Present*, **KAIST**, Daejeon, Republic of Korea  
-  Ph.D. Student in Electrical Engineering (M.S.–Ph.D. Integrated Program)  
-  Advisor: Prof. Yong Man Ro
-- *2017 – 2023*, **Korea University**, Seoul, Republic of Korea  
-  B.S. in Electrical Engineering
+
+# 🤝 Academic Service
+
+**Conference and Workshop Reviewer**
+
+- IEEE International Conference on Image Processing (ICIP) Workshops, 2024, 2025
+- ACL Rolling Review (ARR), May 2025
+
+**Journal Reviewer**
+
+- IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)
+- IEEE Transactions on Image Processing (TIP)
+- IEEE Signal Processing Letters (SPL)
+
+
+# 📚 Teaching
+
+**Teaching Assistant, KAIST**
+
+- EE.30005 Introduction to Electronics Design Lab (Fall 2023, Spring 2024, Spring 2026)
+- EE.20002 Signals and Systems (Fall 2025)
+- EE.40074 Introduction to Multimedia (Spring 2025)
+- EE.89907 Special Topics in Signal Processing: Multimedia Processing and Learning (Fall 2024)
