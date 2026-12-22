@@ -170,6 +170,9 @@ Byung-Kwan Lee, Sangyun Chung, Chae Won Kim, **Beomchan Park**, Yong Man Ro
 - *2021*, **Honorable Mention**, The World Embedded Software Contest (Intelligent Humanoid Division).  
   [Demo Video](https://www.youtube.com/watch?v=iA-TCOKYVdk)
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
+# 📖 Education
+- *2023 – Present*, **KAIST**, Daejeon, Republic of Korea  
+  Ph.D. Student in Electrical Engineering (M.S.–Ph.D. Integrated Program)  
+  Advisor: Prof. Yong Man Ro
+- *2017 – 2023*, **Korea University**, Seoul, Republic of Korea  
+  B.S. in Electrical Engineering
