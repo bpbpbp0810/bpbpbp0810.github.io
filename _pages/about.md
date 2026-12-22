@@ -16,6 +16,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
+# 👋 About Me
 
 Hi! I'm Beomchan Park, a Ph.D. candidate at [KAIST](https://www.kaist.ac.kr/en/), advised by [Prof. Yong Man Ro](https://www.ivllab.kaist.ac.kr/people/professor) at the [Integrated Vision and Language (IVL) Lab](https://www.ivllab.kaist.ac.kr/). I received my B.S. in Electrical Engineering from Korea University.
 
