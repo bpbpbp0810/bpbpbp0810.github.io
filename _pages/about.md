@@ -162,8 +162,13 @@ Byung-Kwan Lee, Sangyun Chung, Chae Won Kim, **Beomchan Park**, Yong Man Ro
 </div>
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
+- *2025*, **Bronze Prize**, 31st Samsung HumanTech Paper Awards (Computer Science & Engineering).  
+  Paper: [Meteor: Mamba-based Traversal of Rationale for Large Language and Vision Models](https://arxiv.org/abs/2405.15574)
+- *2024*, **Best Paper Award**, KCC Explainable AI (XAI) Workshop.  
+  Paper: [CoLLaVO: Crayon Large Language and Vision mOdel](https://aclanthology.org/2024.findings-acl.66/)
+- *2023 – Present*, **Government Scholarship**, KAIST.
+- *2021*, **Honorable Mention**, The World Embedded Software Contest (Intelligent Humanoid Division).  
+  [Demo Video](https://www.youtube.com/watch?v=iA-TCOKYVdk)
 
 # 📖 Educations
 - *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
