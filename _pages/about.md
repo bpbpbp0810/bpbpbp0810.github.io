@@ -21,7 +21,7 @@ Hi! I'm Beomchan Park, a Ph.D. student at [KAIST](https://www.kaist.ac.kr/en/), 
 
 I'm broadly interested in computer vision and multimodal AI, with a particular focus on **3D/4D visual understanding** and **robust training** in MLLMs/LVLMs. My research aims to develop AI models that can understand the 3D world and perform reliably in real-world environments.
 
-<a href="https://scholar.google.com/citations?user=8r2twQYAAAAJ&hl=en"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar Citations"></a>
+<!-- <a href="https://scholar.google.com/citations?user=8r2twQYAAAAJ&hl=en"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar Citations"></a> -->
 
 # 📝 Publications
 
