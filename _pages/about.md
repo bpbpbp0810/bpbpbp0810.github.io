@@ -206,7 +206,7 @@ Byung-Kwan Lee, **Beomchan Park**, Chae Won Kim, Yong Man Ro
 
 **Teaching Assistant, KAIST**
 
-- EE.93200 Ph.D. Seminar (EE Colloquium) (Fall 2026)
+- EE.93200 Ph.D. Seminar - EE Colloquium (Fall 2026)
 - EE.30005 Introduction to Electronics Design Lab (Fall 2023, Spring 2024, Spring 2026)
 - EE.20002 Signals and Systems (Fall 2025)
 - EE.40074 Introduction to Multimedia (Spring 2025)
