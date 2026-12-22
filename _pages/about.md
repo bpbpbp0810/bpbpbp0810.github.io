@@ -25,6 +25,8 @@ I'm broadly interested in computer vision and multimodal AI, with a particular f
 
 # 📝 Publications
 
+<small>* Equal contribution.</small>
+
 ## 2026
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/publications/tars.png' alt="TARS" width="100%"></div></div>
@@ -158,8 +160,6 @@ Byung-Kwan Lee, Sangyun Chung, Chae Won Kim, **Beomchan Park**, Yong Man Ro
 
 </div>
 </div>
-
-<small>* Equal contribution.</small>
 
 # 🎖 Honors and Awards
 - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
