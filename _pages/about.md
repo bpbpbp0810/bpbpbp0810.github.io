@@ -34,6 +34,20 @@ I'm broadly interested in computer vision and multimodal AI, with a particular f
   B.S. in Electrical Engineering
 
 
+# 🎖 Honors and Awards
+
+- *2025*, **Bronze Prize**, 31st Samsung HumanTech Paper Awards (Computer Science & Engineering).  
+  Paper: [Meteor: Mamba-based Traversal of Rationale for Large Language and Vision Models](https://arxiv.org/abs/2405.15574)
+
+- *2024*, **Best Paper Award**, KCC Explainable AI (XAI) Workshop.  
+  Paper: [CoLLaVO: Crayon Large Language and Vision mOdel](https://aclanthology.org/2024.findings-acl.66/)
+
+- *2023 – Present*, **Government Scholarship**, KAIST.
+
+- *2021*, **Honorable Mention**, The World Embedded Software Contest (Intelligent Humanoid Division).  
+  [Demo Video](https://www.youtube.com/watch?v=iA-TCOKYVdk)
+
+
 # 📝 Publications
 
 <small>* Equal contribution.</small>
@@ -171,20 +185,6 @@ Byung-Kwan Lee, **Beomchan Park**, Chae Won Kim, Yong Man Ro
 
 </div>
 </div>
-
-
-# 🎖 Honors and Awards
-
-- *2025*, **Bronze Prize**, 31st Samsung HumanTech Paper Awards (Computer Science & Engineering).  
-  Paper: [Meteor: Mamba-based Traversal of Rationale for Large Language and Vision Models](https://arxiv.org/abs/2405.15574)
-
-- *2024*, **Best Paper Award**, KCC Explainable AI (XAI) Workshop.  
-  Paper: [CoLLaVO: Crayon Large Language and Vision mOdel](https://aclanthology.org/2024.findings-acl.66/)
-
-- *2023 – Present*, **Government Scholarship**, KAIST.
-
-- *2021*, **Honorable Mention**, The World Embedded Software Contest (Intelligent Humanoid Division).  
-  [Demo Video](https://www.youtube.com/watch?v=iA-TCOKYVdk)
 
 
 # 🤝 Academic Service
