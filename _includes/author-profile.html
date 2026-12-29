@@ -204,6 +204,10 @@
       {% if author.googlescholar %}
         <a href="{{ author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap"></i></a>
       {% endif %}
+        <a href="/files/CV.pdf" target="_blank" rel="noopener noreferrer" title="Curriculum Vitae" aria-label="Curriculum Vitae"><i class="fas fa-fw fa-file-pdf"></i></a>
+      {% if author.location %}
+        <a href="https://www.google.com/maps/search/?api=1&query={{ author.location | url_encode }}" target="_blank" rel="noopener noreferrer" title="{{ author.location }}" aria-label="{{ author.location }}"><i class="fa fa-fw fa-map-marker"></i></a>
+      {% endif %}
       {% if author.pubmed %}
         <a href="{{ author.pubmed }}"><i class="ai ai-pubmed-square ai-fw"></i></a>
       {% endif %}
